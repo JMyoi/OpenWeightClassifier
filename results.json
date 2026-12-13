@@ -1,0 +1,82 @@
+[
+  {
+    "path": "books/a_dolls_house.txt",
+    "category": "drama"
+  },
+  {
+    "path": "books/alice_in_wonderland.txt",
+    "category": "fiction"
+  },
+  {
+    "path": "books/chemical_history_of_a_candle.txt",
+    "category": "science"
+  },
+  {
+    "path": "books/declaration_of_independence.txt",
+    "category": "history"
+  },
+  {
+    "path": "books/frederick_douglass.txt",
+    "category": "history"
+  },
+  {
+    "path": "books/importance_of_being_earnest.txt",
+    "category": "drama"
+  },
+  {
+    "path": "books/jekyll_and_hyde.txt",
+    "category": "fiction"
+  },
+  {
+    "path": "books/meditations.txt",
+    "category": "history"
+  },
+  {
+    "path": "books/metamorphosis.txt",
+    "category": "fiction"
+  },
+  {
+    "path": "books/problems_of_philosophy.txt",
+    "category": "philosophy_religion"
+  },
+  {
+    "path": "books/relativity.txt",
+    "category": "science"
+  },
+  {
+    "path": "books/romeo_and_juliet.txt",
+    "category": "drama"
+  },
+  {
+    "path": "books/songs_of_innocence_and_experience.txt",
+    "category": "poetry"
+  },
+  {
+    "path": "books/tao_teh_king.txt",
+    "category": "philosophy_religion"
+  },
+  {
+    "path": "books/the_raven.txt",
+    "category": "poetry"
+  },
+  {
+    "path": "books/the_time_machine.txt",
+    "category": "fiction"
+  },
+  {
+    "path": "books/the_waste_land.txt",
+    "category": "poetry"
+  },
+  {
+    "path": "books/the_yellow_wallpaper.txt",
+    "category": "fiction"
+  },
+  {
+    "path": "books/treatise_on_light.txt",
+    "category": "science"
+  },
+  {
+    "path": "books/up_from_slavery.txt",
+    "category": "history"
+  }
+]
